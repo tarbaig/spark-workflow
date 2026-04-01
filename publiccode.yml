@@ -51,7 +51,7 @@ description:
     - images/image4.jpg
   en:
     genericName: SPARK Workflow
-    shortDescription: The AI modules from the SPARK project (Accelerating Planning and Approval Processes through AI) support complex planning and approval processes within public administration.
+    shortDescription: The AI modules from the SPARK project support complex planning and approval processes within public administration.
     longDescription: |-
       ## Project Objectives and Core Functionalities
 
